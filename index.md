@@ -7,7 +7,10 @@ This policy covers "AI Portal: private chat and documents" and its optional "AI 
 
 ## The short version
 
-- Your chats, answers, documents and translations stay on your PC. AI Portal talks only to the free Portal AI Host app running on the same PC, which runs the AI model locally.
+- By default your chats, answers and documents stay on your PC and are handled by Portal AI Host on this PC. No analytics, no ads, no tracking.
+- Features that use the internet are optional and off until you turn them on. Cloud models and web search can be turned off at any time in Settings.
+- Cloud models (your own Anthropic, OpenAI or Google key): when you choose one, that chat's messages, and any document passages or attached text sent with them, go to the provider you chose, under their terms.
+- Web search: only the search words you confirm go to your search service (Brave or your own SearXNG server); up to 2 result websites are contacted directly and can see your PC's address.
 - There is no account, no ads, no analytics and no tracking.
 - Crash reports are on by default and can be turned off with one click. They never contain your chats, documents, file names, folder paths, account name, PC name or IP address.
 - Your chat history is encrypted on disk.
